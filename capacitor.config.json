@@ -1,0 +1,8 @@
+{
+  "appId": "com.imtihani.app",
+  "appName": "امتحاني",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#453c67"
+  }
+}
